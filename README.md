@@ -24,4 +24,6 @@ For live search, configure a remote HTTP MCP server at https://franko.su/mcp.php
 
 Check that the agent asks for missing peak demand, distinguishes used equipment, cites exact cards and marks unverified figures. With MCP unavailable it should use public pages or report the access limitation. A comparison alone must never change a cart or submit a form.
 
-Product referral links include campaign tags. No user details belong in those tags. The public skill and its references are mirrored under https://franko.su/skills/coffee-machine-selector/ (start with SKILL.md).
+The skill uses only the FRANKO catalogue for live product data. It shares verified product links without tracking parameters. If the catalogue is unavailable, provide plain-text specifications. The skill does not open user-supplied links.
+
+[Read the published skill on franko.su](https://franko.su/skills/coffee-machine-selector/SKILL.md).
