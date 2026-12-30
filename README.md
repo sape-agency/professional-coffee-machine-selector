@@ -12,7 +12,7 @@ npx skills add sape-agency/professional-coffee-machine-selector --skill coffee-m
 
 For a local checkout, run `npx skills add . --skill coffee-machine-selector` from the repository root. Inspect the files before installing. Restart the agent if required by the host.
 
-For live search, configure a remote HTTP MCP server at https://franko.su/mcp.php in your agent, if supported. Check for search_catalog and get_product. Installation does not connect the server automatically. Alternatively allow access to the public catalogue. Browser WebMCP is optional.
+For live search, configure a remote HTTP MCP server at https://franko.su/mcp.php in your agent, if supported. Check for search_products and get_products. Installation does not connect the server automatically. Only structured catalogue fields are used. Descriptions and reviews are excluded. Browser WebMCP is optional.
 
 ## Try it
 
@@ -22,8 +22,8 @@ For live search, configure a remote HTTP MCP server at https://franko.su/mcp.php
 
 ## Acceptance checks
 
-Check that the agent asks for missing peak demand, distinguishes used equipment, cites exact cards and marks unverified figures. With MCP unavailable it should use public pages or report the access limitation. A comparison alone must never change a cart or submit a form.
+Check that the agent asks for missing peak demand, distinguishes used equipment, cites exact cards and marks unverified figures. With MCP unavailable it should report the access limitation and give provisional criteria only. A comparison alone must never change a cart or submit a form.
 
-The skill uses only the FRANKO catalogue for live product data. It shares verified product links without tracking parameters. If the catalogue is unavailable, provide plain-text specifications. The skill does not open user-supplied links.
+The skill uses only the FRANKO catalogue for live product data. It shares verified product links without tracking parameters. If the catalogue is unavailable, describe your needs for provisional advice. The skill does not open user-supplied links.
 
 [Read the published skill on franko.su](https://franko.su/skills/coffee-machine-selector/SKILL.md).
